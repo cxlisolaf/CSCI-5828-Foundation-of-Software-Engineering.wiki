@@ -1,5 +1,9 @@
-Introduction
-Elastic of distributed system is still ...
+## Introduction
+Serverless is often referred to as Faas (Function as a service), and it does not really mean no servers.
+This is the next step how we build, deploy and manage our applications in the cloud.
+HW server-> hw viturlizatin->container?
+And this new model of serverless provides true scability and easy to develop.
+
 Clould providers have already developed infrastructe to run event-driven, stateless functions/ micro-services.
 amazon lambda, 
 google cloud functions./
@@ -12,7 +16,7 @@ remote storage to store the system states
 
 the component includes compute runtimes aka function as service via containers (ex. dockers, lrx?), which did not stoare any data.
 
-Advantages
+## Advantages
 It is pricing on demanding, so it is cost -efficient.
 
 Easy to develop, as user only need to care about coding their function, no need to worry about the configuration and how to write parelle runing code.
@@ -20,6 +24,9 @@ Easy to develop, as user only need to care about coding their function, no need 
 applications
 
 challenging
+latency, runtime start-up time
+
+debug problem
 
 References:
 
