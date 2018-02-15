@@ -3,7 +3,7 @@ Serverless is often referred to as Faas (Function as a service), and it does not
 
 This is the next step how we build, deploy and manage our applications in the cloud. In the early age architecture, applications are built upon physical hardware servers. Latter "HW virtualization" technology greatly reduce the operation cost on the number of "always on servers" servers even they are often underutilized. Followed those container-based technologies enable operating system-level virtualization. Container user isolation method (cgoups, namepsace) to allow independent runtime over a single OS and avoids slow provisioning and overheads of virtual machines. Both VM and container architectures are still server oriented. While with serverless architecture, the application is defined as a set of functions with access to remote database that stores the systems states (the function is stateless), and there is no need to set up servers by the developers. 
 
-
+![](http://2.bp.blogspot.com/-lAhRea_vM1I/WQ6C9ZdcnHI/AAAAAAAAGPw/P48dS0BaFVEVr-WLaVQyrF7GTOf2ItK2QCK4B/s1600/serverlessFig1.png)
 
 Figure 1 shows the different kinds of services
 
