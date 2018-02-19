@@ -14,3 +14,4 @@ distributed ： add a vCenter server to make the configuration more centralized.
 
 ## reference
 1. http://www.openvswitch.org/
+2. https://github.com/openvswitch/ovs
