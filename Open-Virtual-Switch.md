@@ -14,7 +14,8 @@ congestion control of Datacenter network through the edge
 the traditional TCP stack is not suitable for the DataCenter network, and it would be tedious to modify the VM's TCP implantation. OVS provides the power to manipulate the TCP stack to adapt DataCenter network.
 //load balance?
 
-
+## Characters:
+Under cloud virtual environment, VMs come and goes dynamically and the network configuration dynamically changes as well.
 
 ![](https://en.wikipedia.org/wiki/File:Distributed_Open_vSwitch_instance.svg)
 
