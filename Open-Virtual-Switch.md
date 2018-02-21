@@ -7,7 +7,7 @@ The virtual environment plays a critical role in the success cloud computing and
 
 Open vSwitch is a software Defined based method to virtualize network layer on hypervisors, thus provides the network connection for VMs on one/multiple hosters. From the "/www.openvswitch.org": "Open vSwitch is a production quality, multilayer virtual switch licensed under the open source Apache 2.0 license. It is designed to enable massive network automation through programmatic extension, while still supporting standard management interfaces and protocols (e.g. NetFlow, sFlow, SPAN, RSPAN, CLI, LACP, 802.1ag).”
 
-![](https://p4.org/p4/p4-and-open-vswitch.html)
+![](https://p4.org/assets/ovs-plus-p4.png)
 
 ## power the edge
 congestion control of Datacenter network through the edge
