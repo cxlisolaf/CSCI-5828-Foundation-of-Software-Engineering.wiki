@@ -22,15 +22,20 @@ Here is the pintool code:
 
 //define a globle variable.
 
-`VOID docount() { icount++; }
+```VOID docount() { icount++; }
 VOID Instruction(INS ins, VOID *v)
 {
     INS_InsertCall(ins, IPOINT_BEFORE, (AFUNPTR)docount, IARG_END);
-}`
+}
+```
+
+define a couting function, and insert before on to each instructions.
+
+I will bring more details in the following week.
 
 
-
-
+-------------------
+Xiaolan cai
 
 
 ## Reference
